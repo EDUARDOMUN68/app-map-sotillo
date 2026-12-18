@@ -3,8 +3,8 @@
   "zone": "670503",
   "area": "Sur de Ávila",
   "municipality": "Sotillo de la Adrada",
-  "checkedAt": "2026-12-18T17:54:12.690530+00:00",
-  "lastSuccessAt": "2026-12-18T17:54:12.690530+00:00",
+  "checkedAt": "2026-12-18T21:52:18.515029+00:00",
+  "lastSuccessAt": "2026-12-18T21:52:18.515029+00:00",
   "status": "ok",
   "source": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
   "alerts": [
@@ -18,6 +18,19 @@
       "probability": "40%-70%",
       "onset": "2026-12-19T10:00:00+01:00",
       "expires": "2026-12-19T17:59:59+01:00",
+      "zone": "670503",
+      "area": "Sur de Ávila"
+    },
+    {
+      "id": "2.49.0.0.724.0.ES.20261218175650.670503VIRM20111797616610",
+      "sent": "2026-12-18T17:56:50-00:00",
+      "level": "amarillo",
+      "headline": "Aviso de vientos de nivel amarillo. Sur de Ávila",
+      "description": "Rachas máximas: 70 km/h. Viento del noroeste.",
+      "instruction": "Esté atento. Manténgase informado de la predicción meteorológica más actualizada. Se pueden producir daños moderados a personas y bienes, especialmente a aquellos vulnerables o en zonas expuestas al fenómeno.",
+      "probability": "40%-70%",
+      "onset": "2026-12-20T00:00:00+01:00",
+      "expires": "2026-12-20T11:59:59+01:00",
       "zone": "670503",
       "area": "Sur de Ávila"
     }
