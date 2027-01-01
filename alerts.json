@@ -3,8 +3,8 @@
   "zone": "670503",
   "area": "Sur de Ávila",
   "municipality": "Sotillo de la Adrada",
-  "checkedAt": "2027-01-01T16:56:21.201427+00:00",
-  "lastSuccessAt": "2027-01-01T16:56:21.201427+00:00",
+  "checkedAt": "2027-01-01T22:40:11.504578+00:00",
+  "lastSuccessAt": "2027-01-01T22:40:11.504578+00:00",
   "status": "ok",
   "source": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml",
   "alerts": []
